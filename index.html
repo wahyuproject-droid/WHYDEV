@@ -1,0 +1,376 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Wp PROJECT</title>
+  <meta name="description" content="Portfolio Wahyu — lengkap, banyak teks, banyak penghargaan, animasi, rapi & responsif."/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Background -->
+  <div class="bg-image" aria-hidden="true"></div>
+  <div class="bg-overlay" aria-hidden="true"></div>
+  <canvas id="particles" aria-hidden="true"></canvas>
+
+  <!-- NAV -->
+  <header class="nav" role="banner">
+    <div class="brand">Why<span>Project</span></div>
+    <button class="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav aria-label="Primary">
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#datadiri">Data Diri</a></li>
+        <li><a href="#pendidikan">Pendidikan</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="home" class="hero section">
+      <div class="container hero-inner">
+        <p class="overline reveal">Portfolio • Kompetisi • Eskul • Coding • Kreatif</p>
+        <h1 class="title-xl reveal">Wahyu <span class="accent">Agung Putra Kusuma</span></h1>
+        <p class="subtitle typing reveal" aria-live="polite"></p>
+
+        <div class="hero-actions reveal">
+          <a class="btn primary" href="#awards">Lihat Penghargaan</a>
+          <a class="btn ghost" href="#projects">Lihat Proyek</a>
+          <button id="downloadCV" class="btn outline" title="Download CV (placeholder)">Download CV</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT ME (PANJANG SEKALI) -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="title reveal">About Me</h2>
+        <article class="card lead about-long reveal">
+          <h3>Profil Singkat</h3>
+          <p>
+            Nama: <strong>Wahyu Agung Putra Kusuma</strong> — lahir 2010. Saya adalah pelajar, pembelajar mandiri,
+            dan pencinta teknologi. Dari anak yang penasaran dengan tampilan situs, saya tumbuh menjadi seseorang yang
+            senang merancang antarmuka, menulis script kecil untuk interaksi, dan mengoptimalkan pengalaman pengguna.
+          </p>
+
+          <h3>Perjalanan yang Panjang dan Rinci</h3>
+          <p>
+            Ketika pertama kali belajar, saya memulai dengan HTML sederhana: membuat halaman tentang hobi. Lalu saya
+            membaca dokumentasi, praktek CSS untuk layout, dan bereksperimen dengan Flexbox & Grid. JavaScript membuka
+            dunia interaksi — dari efek tombol kecil sampai membuat slider, form validasi, dan modul modular.  
+            Setiap proyek saya dokumentasikan: tujuan, langkah, kendala, solusi. Dokumentasi itu membantu saya
+            ketika mengulang atau memperbaiki kesalahan. Selain belajar teknis, saya aktif membangun soft-skill:
+            kepemimpinan di OSIS, kerja kelompok di ekskul IT, dan komunikasi saat memimpin tim Mobile Legends.
+          </p>
+
+          <h3>Filosofi Belajar</h3>
+          <p>
+            Filosofi saya sederhana — "belajar terus, praktik banyak, bagikan pengetahuan". Saya percaya kegagalan
+            bukan akhir: ia adalah data. Data dipelajari, strategi diubah, dan percobaan diulang. Metode ini saya terapkan
+            di coding (debugging), turnamen (evaluasi replay), dan di sekolah (presentasi & mentoring teman).
+          </p>
+
+          <h3>Visi, Misi & Target</h3>
+          <p>
+            Visi: jadi developer & content creator yang membantu pelajar memahami teknologi.  
+            Misi: buat minimal 10 project edukasi ringan dalam 3 tahun, adakan 5 workshop gratis untuk teman sekolah,
+            dan menulis 20 artikel/tutorial singkat. Target teknis: kuasai JS, dasar-backend, dan optimasi performa.
+          </p>
+
+          <h3>Pengalaman Kerja Tim & Kepemimpinan</h3>
+          <p>
+            Saya sering dipercaya menjadi kapten tim atau koordinator acara. Tugas saya: menyiapkan strategi,
+            memecah tugas, dan memastikan komunikasi berjalan. Di tim MLBB, saya belajar membuat draft latihan,
+            merekam replay, dan menganalisis kesalahan sehingga performa tim meningkat.
+          </p>
+
+          <h3>Nilai yang Dijaga</h3>
+          <ul>
+            <li>Komitmen — menyelesaikan tugas sampai tuntas.</li>
+            <li>Kolaborasi — bekerja rapi dan menghargai kontribusi teman.</li>
+            <li>Ketelitian — dokumentasi & naming convention di kode.</li>
+            <li>Berbagi — mengajar teman yang tertinggal agar semua berkembang.</li>
+          </ul>
+
+          <h3>Ringkasan Singkat (One-liner)</h3>
+          <p class="small">
+            Developer muda — UI/UX minded, JavaScript-friendly, MLBB competitive, siap berkontribusi, belajar setiap hari.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- DATA DIRI -->
+    <section id="datadiri" class="section">
+      <div class="container">
+        <h2 class="title reveal">Data Diri</h2>
+        <div class="info-grid">
+          <div class="card reveal"><span>Nama</span><strong> Wahyu Agung Putra Kusuma</strong></div>
+          <div class="card reveal"><span>Tahun Lahir</span><strong> 2010</strong></div>
+          <div class="card reveal"><span>Umur</span><strong><span id="umur">—</span> Tahun</strong></div>
+          <div class="card reveal"><span>Alamat</span><strong> Tangerang, Banten</strong></div>
+          <div class="card reveal"><span>Sekolah</span><strong> SD Cimone 6 → Pesantren Ummur Rodiyah → SMPI Nusantara → SMK An-Nur</strong></div>
+          <div class="card reveal"><span>Cita-cita</span><strong> Programmer & Game Developer</strong></div>
+          <div class="card reveal"><span>Cita-cita Jangka Pendek</span><strong> Juara lomba coding lokal</strong></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PENDIDIKAN -->
+    <section id="pendidikan" class="section">
+      <div class="container">
+        <h2 class="title reveal">Pendidikan</h2>
+        <div class="timeline">
+          <div class="t-item reveal"><div class="t-dot"></div><div class="t-card"><h4>SD Cimone 6</h4><p>Dasar akademik & kepribadian.</p></div></div>
+          <div class="t-item reveal"><div class="t-dot"></div><div class="t-card"><h4>Pesantren Ummur Rodiyah (1 bulan)</h4><p>Penguatan karakter & disiplin.</p></div></div>
+          <div class="t-item reveal"><div class="t-dot"></div><div class="t-card"><h4>SMPI Nusantara</h4><p>Mulai aktif di ekskul IT & lomba.</p></div></div>
+          <div class="t-item reveal"><div class="t-dot"></div><div class="t-card"><h4>SMK An-Nur</h4><p>Fokus praktis: front-end & proyek tim.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="title reveal">Skills & Tools</h2>
+        <div class="skills">
+          <!-- many skill cards -->
+          <div class="skill card reveal">
+            <div class="skill-head"><span>HTML & CSS</span><span>98%</span></div>
+            <div class="bar" data-percent="98"><span style="--w:98%"></span></div>
+            <p class="small">Responsive layout, semantic HTML, accessibility basics (a11y).</p>
+            <div class="skill-tags"><span>Flexbox</span><span>Grid</span><span>Responsive</span><span>Animations</span></div>
+          </div>
+
+          <div class="skill card reveal">
+            <div class="skill-head"><span>JavaScript (Vanilla)</span><span>92%</span></div>
+            <div class="bar" data-percent="92"><span style="--w:92%"></span></div>
+            <p class="small">DOM, events, modular design, small state management.</p>
+            <div class="skill-tags"><span>DOM</span><span>Fetch</span><span>ES6+</span><span>Animation</span></div>
+          </div>
+
+          <div class="skill card reveal">
+            <div class="skill-head"><span>UI/UX</span><span>88%</span></div>
+            <div class="bar" data-percent="88"><span style="--w:88%"></span></div>
+            <p class="small">Wireframing, usability, visual hierarchy.</p>
+            <div class="skill-tags"><span>Wireframe</span><span>Prototype</span><span>Testing</span></div>
+          </div>
+
+          <div class="skill card reveal">
+            <div class="skill-head"><span>Game Strategy (MLBB)</span><span>94%</span></div>
+            <div class="bar" data-percent="94"><span style="--w:94%"></span></div>
+            <p class="small">Drafting, shot-calling, hero pool analysis.</p>
+            <div class="skill-tags"><span>Shot-calling</span><span>Macro</span></div>
+          </div>
+
+          <div class="skill card reveal">
+            <div class="skill-head"><span>Git & Collaboration</span><span>84%</span></div>
+            <div class="bar" data-percent="84"><span style="--w:84%"></span></div>
+            <p class="small">Branching, PRs, basic CI awareness.</p>
+            <div class="skill-tags"><span>Git</span><span>PR</span><span>Collab</span></div>
+          </div>
+
+          <div class="skill card reveal">
+            <div class="skill-head"><span>Design Tools</span><span>80%</span></div>
+            <div class="bar" data-percent="80"><span style="--w:80%"></span></div>
+            <p class="small">Figma basics, poster design, prototype export.</p>
+            <div class="skill-tags"><span>Figma</span><span>Canva</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ESKUL -->
+    <section id="eskul" class="section">
+      <div class="container">
+        <h2 class="title reveal">Ekstrakurikuler & Kegiatan</h2>
+        <div class="grid">
+          <div class="card reveal">Tim Mobile Legends — Kapten & Strategi</div>
+          <div class="card reveal">Klub Teknologi — Workshop & Mentoring</div>
+          <div class="card reveal">Tim Multimedia — Poster & Video</div>
+          <div class="card reveal">OSIS & Pramuka — Kepemimpinan & Event</div>
+          <div class="card reveal">Volunteer — Pengabdian Publik</div>
+          <div class="card reveal">Klub Bahasa — Public Speaking</div>
+        </div>
+      </div>
+    </section>
+
+   <!-- ===== Penghargaan Section ===== -->
+<section id="awards" class="section">
+  <h2 class="section-title">🏆 Penghargaan & Prestasi</h2>
+  <div class="cards">
+
+    <!-- Akademik -->
+    <div class="card"><h3>Juara 1</h3><p>Lomba Desain Web Tingkat Kota 2023</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Olimpiade Matematika SMP Nusantara 2021</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Lomba Poster Digital Nasional 2022</p></div>
+    <div class="card"><h3>Juara 1</h3><p>English Debate Competition 2022</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Olimpiade IPA Se-Kota Tangerang 2023</p></div>
+
+    <!-- Coding & IT -->
+    <div class="card"><h3>Juara 1</h3><p>Hackathon Pelajar Indonesia 2023</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Lomba Aplikasi Mobile Tingkat SMK 2024</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Kompetisi Cyber Security Junior 2023</p></div>
+    <div class="card"><h3>Juara 1</h3><p>Lomba Animasi Digital 2022</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Website Development Contest 2024</p></div>
+
+    <!-- Gaming & Esport -->
+    <div class="card"><h3>Juara 1</h3><p>Turnamen Mobile Legends Classmeet 2022</p></div>
+    <div class="card"><h3>Juara 1</h3><p>MLBB Warkop Cup 2023</p></div>
+    <div class="card"><h3>Juara 2</h3><p>MLBB Antar Sekolah Se-Tangerang 2023</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Mobile Legends Online Tournament 2022</p></div>
+    <div class="card"><h3>Juara 1</h3><p>PUBG Mobile School Championship 2023</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Free Fire Competition Classmeet 2022</p></div>
+
+    <!-- Organisasi & Ekstrakurikuler -->
+    <div class="card"><h3>Juara 1</h3><p>Lomba Cerdas Cermat OSIS Antar Sekolah 2021</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Paskibra Baris Berbaris Kota Tangerang 2022</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Festival Basket Antar Sekolah 2023</p></div>
+    <div class="card"><h3>Juara 1</h3><p>Turnamen Futsal Classmeet 2022</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Pramuka Tingkat Nasional 2020</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Lomba Pidato Bahasa Indonesia 2021</p></div>
+
+    <!-- Event Sosial -->
+    <div class="card"><h3>Juara 1</h3><p>Lomba Panjat Pinang 17 Agustus 2022</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Lomba Balap Karung PHBN 2021</p></div>
+    <div class="card"><h3>Juara 3</h3><p>Lomba E-Sport HUT RI 2023</p></div>
+    <div class="card"><h3>Juara 1</h3><p>Volunteer Sosial & Donasi Gempa 2022</p></div>
+    <div class="card"><h3>Juara 2</h3><p>Panitia PHBN Desa Cimone 2021</p></div>
+
+  </div>
+</section>
+
+
+    <!-- PROJECTS (ringkasan banyak) -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="title reveal">Proyek Pilihan</h2>
+        <div class="cards reveal">
+          <div class="card"><h4>Website Profil Sekolah</h4><p class="small">Responsive, ringan, dokumentasi lengkap.</p></div>
+          <div class="card"><h4>Dashboard Turnamen ML</h4><p class="small">Rekap skor, MVP tracking, UI sederhana.</p></div>
+          <div class="card"><h4>Poster Edukasi Interaktif</h4><p class="small">Animasi ringan & optimasi gambar.</p></div>
+          <div class="card"><h4>Mini Game Edukasi — Prototype</h4><p class="small">Belajar sambil bermain sederhana.</p></div>
+          <div class="card"><h4>Script Automasi Rilis</h4><p class="small">Automasi rename & pack aset sederhana.</p></div>
+        </div>
+      </div>
+    </section>
+
+  
+
+    <!-- MOTIVASI -->
+    <section id="motivasi" class="section">
+      <div class="container">
+        <h2 class="title reveal">Kata-Kata Motivasi</h2>
+        <div class="slider reveal" id="quoteSlider">
+          <div class="slide">“Konsistensi kecil setiap hari mengalahkan semangat besar sesaat.”</div>
+          <div class="slide">“Error adalah guru — baca pesannya, bukan takut padanya.”</div>
+          <div class="slide">“Kerja keras + strategi = peluang juara.”</div>
+          <div class="slide">“Bermimpi besar, mulai dari langkah kecil.”</div>
+          <div class="slide">“Bagikan ilmu, kembangkan komunitas.”</div>
+        </div>
+        <div class="slider-controls reveal">
+          <button class="dot active" data-slide="0" aria-label="Slide 1"></button>
+          <button class="dot" data-slide="1" aria-label="Slide 2"></button>
+          <button class="dot" data-slide="2" aria-label="Slide 3"></button>
+          <button class="dot" data-slide="3" aria-label="Slide 4"></button>
+          <button class="dot" data-slide="4" aria-label="Slide 5"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOBI -->
+    <section id="hobi" class="section">
+      <div class="container">
+        <h2 class="title reveal">Hobi & Minat (Banyak)</h2>
+        <div class="grid reveal">
+          <div class="card">🎮 Gaming — Latihan & strategi tim</div>
+          <div class="card">💻 Coding — Eksperimen & project</div>
+          <div class="card">🎨 Desain — Poster & UI mockup</div>
+          <div class="card">📚 Membaca — Teknologi & motivasi</div>
+          <div class="card">🎥 Multimedia — Edit video pendek</div>
+          <div class="card">🏃 Olahraga — Jaga stamina & fokus</div>
+          <div class="card">📝 Menulis artikel tutorial</div>
+          <div class="card">🤝 Volunteer di komunitas lokal</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section id="testimoni" class="section">
+      <div class="container">
+        <h2 class="title reveal">Testimoni</h2>
+        <div class="cards reveal">
+          <div class="card">"Wahyu sangat berdedikasi." — Guru Pembimbing</div>
+          <div class="card">"MVP & developer yang bisa diandalkan." — Kapten Tim</div>
+          <div class="card">"Kode rapi & dokumentasi lengkap." — Mentor</div>
+          <div class="card">"Suka berbagi ilmu dengan teman." — Teman Sekolah</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <h2 class="title reveal">FAQ</h2>
+        <details class="card reveal"><summary>Apakah situs responsif?</summary><p>Ya — dirancang untuk mobile & desktop.</p></details>
+        <details class="card reveal"><summary>Bisa ubah tema?</summary><p>Bisa — ubah variabel di :root pada style.css.</p></details>
+        <details class="card reveal"><summary>Bagaimana cara menghubungi?</summary><p>Gunakan form kontak atau email.</p></details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="title reveal">Contact</h2>
+        <div class="contact reveal">
+          <div class="contact-card card">
+            <h4>Hubungi Saya</h4>
+            <form id="contactForm" novalidate>
+              <label>Nama<input type="text" name="name" required /></label>
+              <label>Email<input type="email" name="email" required /></label>
+              <label>Pesan<textarea name="message" rows="4" required></textarea></label>
+              <div class="form-actions">
+                <button type="submit" class="btn primary">Kirim</button>
+                <button type="button" id="copyEmail" class="btn ghost">Salin Email</button>
+              </div>
+              <p id="formMsg" class="small" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="contact-card card">
+            <h4>Sosial</h4>
+            <ul class="socials">
+              <li><a href="#" target="_blank" rel="noopener">Instagram</a></li>
+              <li><a href="#" target="_blank" rel="noopener">GitHub</a></li>
+              <li><a href="#" target="_blank" rel="noopener">YouTube</a></li>
+            </ul>
+
+            <h4 class="mt">Quick Info</h4>
+            <p class="small">Email: <a id="plainEmail" href="mailto:wahyu@example.com">wahyu@example.com</a></p>
+            <p class="small">Siap untuk kolaborasi, mentoring & lomba.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">© 2025 Wahyu Agung Putra Kusuma — All Rights Reserved</footer>
+    <button id="toTop" aria-label="Back to top">↑</button>
+  </main>
+
+  <!-- Award modal -->
+  <div id="awardModal" class="modal" aria-hidden="true">
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
